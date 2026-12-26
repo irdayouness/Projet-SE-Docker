@@ -1,4 +1,4 @@
-# Observations du groupe 15
+# Observations
 
 ## Construction et déploiement
 
