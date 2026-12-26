@@ -24,3 +24,5 @@ Trois instances de Nginx partagent une image. La première sert à tester les é
 | [07](captures/07_lancement.png) | Boucle de lancement |
 
 Les noms décrivent les preuves disponibles. Les versions de la VM, les couches et la consommation ne figurent pas dans les captures. Les commandes de collecte sont dans le guide. Les invites de terminal affichent le nom du compte et de la machine. Vérifier ces informations avant une publication publique.
+
+
